@@ -1,0 +1,119 @@
+/* Gerado por scripts/tokens.mjs. Edite docs/design/tokens.json. */
+:root {
+  color-scheme: light;
+  --ui-bg: #eceff4;
+  --ui-surface: #ffffff;
+  --ui-surface-2: #e5e9f0;
+  --ui-border: #d8dee9;
+  --ui-border-input: #74819a;
+  --ui-text: #2e3440;
+  --ui-text-muted: #4c566a;
+  --ui-accent: #3f618c;
+  --ui-on-accent: #ffffff;
+  --ui-accent-soft: #dce6f1;
+  --ui-danger: #a13a45;
+  --ui-on-danger: #ffffff;
+  --ui-success: #466631;
+  --ui-on-success: #ffffff;
+  --ui-done: #e2ebda;
+  --ui-warning: #7a5510;
+  --ui-superset: #7a4f72;
+  --ui-superset-soft: #f0e6ee;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='nord-light']) {
+    color-scheme: dark;
+    --ui-bg: #2e3440;
+    --ui-surface: #3b4252;
+    --ui-surface-2: #40495a;
+    --ui-border: #4c566a;
+    --ui-border-input: #95a1b8;
+    --ui-text: #eceff4;
+    --ui-text-muted: #c2cad7;
+    --ui-accent: #88c0d0;
+    --ui-on-accent: #2e3440;
+    --ui-accent-soft: #37495a;
+    --ui-danger: #f0a8ae;
+    --ui-on-danger: #2e3440;
+    --ui-success: #b1cb9b;
+    --ui-on-success: #2e3440;
+    --ui-done: #414f51;
+    --ui-warning: #ebcb8b;
+    --ui-superset: #d6b5d0;
+    --ui-superset-soft: #4b465a;
+  }
+}
+:root[data-theme='nord-dark'] {
+  color-scheme: dark;
+  --ui-bg: #2e3440;
+  --ui-surface: #3b4252;
+  --ui-surface-2: #40495a;
+  --ui-border: #4c566a;
+  --ui-border-input: #95a1b8;
+  --ui-text: #eceff4;
+  --ui-text-muted: #c2cad7;
+  --ui-accent: #88c0d0;
+  --ui-on-accent: #2e3440;
+  --ui-accent-soft: #37495a;
+  --ui-danger: #f0a8ae;
+  --ui-on-danger: #2e3440;
+  --ui-success: #b1cb9b;
+  --ui-on-success: #2e3440;
+  --ui-done: #414f51;
+  --ui-warning: #ebcb8b;
+  --ui-superset: #d6b5d0;
+  --ui-superset-soft: #4b465a;
+}
+
+@theme inline {
+  --color-*: initial;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+  --color-bg: var(--ui-bg);
+  --color-surface: var(--ui-surface);
+  --color-surface-2: var(--ui-surface-2);
+  --color-border: var(--ui-border);
+  --color-border-input: var(--ui-border-input);
+  --color-fg: var(--ui-text);
+  --color-muted: var(--ui-text-muted);
+  --color-accent: var(--ui-accent);
+  --color-on-accent: var(--ui-on-accent);
+  --color-accent-soft: var(--ui-accent-soft);
+  --color-danger: var(--ui-danger);
+  --color-on-danger: var(--ui-on-danger);
+  --color-success: var(--ui-success);
+  --color-on-success: var(--ui-on-success);
+  --color-done: var(--ui-done);
+  --color-warning: var(--ui-warning);
+  --color-superset: var(--ui-superset);
+  --color-superset-soft: var(--ui-superset-soft);
+  --font-sans: 'Archivo Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1rem;
+  --text-xs--font-weight: 600;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.25rem;
+  --text-sm--font-weight: 400;
+  --text-base: 1rem;
+  --text-base--line-height: 1.5rem;
+  --text-base--font-weight: 400;
+  --text-lg: 1.25rem;
+  --text-lg--line-height: 1.625rem;
+  --text-lg--font-weight: 650;
+  --text-xl: 1.75rem;
+  --text-xl--line-height: 2.125rem;
+  --text-xl--font-weight: 700;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+  --shadow-pop: 0 12px 32px rgb(20 24 33 / .28);
+  --ease-ui: cubic-bezier(.2,.8,.2,1);
+  --breakpoint-desktop: 64rem;
+  --spacing-sidebar: 240px;
+  --spacing-content: 720px;
+  --spacing-aside: 360px;
+  --spacing-tabbar: 56px;
+  --spacing-touch: 44px;
+  --spacing-setrow: 52px;
+}

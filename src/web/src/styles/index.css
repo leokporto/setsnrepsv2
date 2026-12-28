@@ -1,0 +1,24 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/archivo';
+@import './tokens.css';
+
+@layer base {
+  body {
+    @apply bg-bg font-sans text-base text-fg antialiased;
+    font-variant-numeric: tabular-nums;
+    -webkit-tap-highlight-color: transparent;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ui-accent);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, ::before, ::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
