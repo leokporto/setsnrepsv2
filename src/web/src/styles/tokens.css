@@ -1,10 +1,10 @@
 /* Gerado por scripts/tokens.mjs. Edite docs/design/tokens.json. */
 :root {
   color-scheme: light;
-  --ui-bg: #eceff4;
+  --ui-bg: #faf9f6;
   --ui-surface: #ffffff;
-  --ui-surface-2: #e5e9f0;
-  --ui-border: #d8dee9;
+  --ui-surface-2: #f0eee8;
+  --ui-border: #e2dfd6;
   --ui-border-input: #74819a;
   --ui-text: #2e3440;
   --ui-text-muted: #4c566a;
@@ -21,7 +21,7 @@
   --ui-superset-soft: #f0e6ee;
 }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme='nord-light']) {
+  :root:not([data-theme='light']) {
     color-scheme: dark;
     --ui-bg: #2e3440;
     --ui-surface: #3b4252;
@@ -43,7 +43,7 @@
     --ui-superset-soft: #4b465a;
   }
 }
-:root[data-theme='nord-dark'] {
+:root[data-theme='dark'] {
   color-scheme: dark;
   --ui-bg: #2e3440;
   --ui-surface: #3b4252;

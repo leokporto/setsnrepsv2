@@ -2,11 +2,10 @@
 
 - **Valores:** [tokens.json](tokens.json) é a fonte única. `npm run tokens`, em `src/web`, gera `src/styles/tokens.css` com os temas e o mapeamento do Tailwind.
 - **Código:** `src/web/src/ui`. **Página de demonstração:** `npm run dev`, em `src/web`.
-- **Do Hevy** vêm só padrões de uso. Marca, ícones, ilustrações, fonte, textos e o azul de destaque não foram usados.
 
 ## Fundamentos
 
-**Cor.** Papéis, nunca hex no componente. Os 56 pares de texto e fundo passam em WCAG AA, 28 por tema. Os neutros e o destaque do tema escuro são Nord; onde a paleta não tinha contraste, o tom foi derivado dela.
+**Cor.** Papéis, nunca hex no componente. Os 56 pares de texto e fundo passam em WCAG AA, 28 por tema. O tema escuro é Nord; onde a paleta não tinha contraste, o tom foi derivado dela. O claro tem fundo off-white, com texto e acentos derivados do Nord.
 
 | Papel | Uso |
 | --- | --- |
@@ -18,7 +17,7 @@
 | `danger`, `warning` | erro e exclusão; sem conexão |
 | `border`, `border-input` | divisória; contorno de campo (3:1) |
 
-**Temas.** `data-theme` no `<html>`: `system`, `nord-light`, `nord-dark`. Mesmos valores de `user_settings.theme`.
+**Temas.** `data-theme` no `<html>`: `system`, `light`, `dark`. Mesmos valores de `user_settings.theme`.
 
 **Tipo.** Archivo (licença OFL), com algarismos de largura fixa. Escala 12, 14, 16, 20, 28. Campo nunca abaixo de 16 px, senão o iPhone dá zoom.
 

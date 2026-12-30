@@ -116,7 +116,7 @@ export function DesignPage() {
         <header className="grid gap-4 desktop:flex desktop:items-end desktop:justify-between">
           <h1 className="text-xl">Componentes</h1>
           <div className="grid grid-cols-2 gap-3 desktop:w-aside">
-            <Select label="Tema" value={theme} onChange={(e) => setTheme(e.target.value)} options={[{ value: 'system', label: 'Do sistema' }, { value: 'nord-light', label: 'Nord claro' }, { value: 'nord-dark', label: 'Nord escuro' }]} />
+            <Select label="Tema" value={theme} onChange={(e) => setTheme(e.target.value)} options={[{ value: 'system', label: 'Do sistema' }, { value: 'light', label: 'Claro' }, { value: 'dark', label: 'Escuro (Nord)' }]} />
             <Select label="Idioma" value={locale} onChange={(e) => setLocale(e.target.value as Locale)} options={[{ value: 'pt-BR', label: 'Português' }, { value: 'en-US', label: 'English' }]} />
           </div>
         </header>

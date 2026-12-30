@@ -1,87 +1,88 @@
-feature,area,priority,original,clone,notes
-Login por e-mail,conta,must,yes,no,Usuário único criado por comando no servidor; sem cadastro público
-Sign in with Apple,conta,could,yes,skip,Uso próprio: login por e-mail basta
-Exclusão de conta pelo app,conta,could,yes,skip,Uso próprio: sem publicação na App Store; apagar direto no banco
-Login com Google,conta,could,yes,skip,Uso próprio: login por e-mail basta
-Catálogo inicial de exercícios de academia,exercícios,must,yes,no,Original informa 400+; meta inicial de 150 a 200 bem curados
-Nomes de exercícios em pt-BR e en-US,exercícios,must,yes,no,Nomes em português vistos nos prints 5 e 9; trocar idioma não pode alterar histórico
-Aliases de busca por idioma,exercícios,should,no,no,Ex.: voador / pec deck / crucifixo na máquina; não confirmado no original
-Animação de execução por exercício,exercícios,must,yes,no,Área de demonstração vista no print 5; exige mídia licenciada ou própria; servir MP4/WebP em vez de GIF
-Imagem de fallback sem animação,exercícios,must,yes,no,Catálogo pode sair antes de toda a mídia estar pronta
-Instruções de execução em texto,exercícios,should,yes,no,Aba Instruções no print 5; conteúdo não visto; escrever ou licenciar texto próprio
-Busca por nome,exercícios,must,yes,no,Print 5: busca parcial (martel) com botão limpar; ignorar acentos
-Filtro por grupo muscular e equipamento,exercícios,must,yes,no,Dois seletores acima da busca (prints 2 e 5)
-Criar exercício personalizado,exercícios,must,yes,no,Prints 3 e 6: mesmo modal no editor e no catálogo; original limita a 7 no plano grátis
-Imagem no exercício personalizado,exercícios,should,yes,no,A web mostra só Adicionar imagem (print 3); vídeo não confirmado
-Duplicar exercício do catálogo como personalizado,exercícios,should,yes,no,
-Editar e arquivar exercício personalizado,exercícios,must,yes,no,Arquivar em vez de excluir para preservar histórico
-Tipos de medição por exercício,exercícios,must,yes,no,8 tipos; define as colunas da tabela de séries
-Suporte a aeróbicos (tempo e distância),exercícios,must,yes,no,Esteira; bicicleta; elíptico; remo
-Inclinação / nível / velocidade em aeróbicos,exercícios,could,no,no,API pública mostra custom_metric; uso exato não verificado
-Criar rotina,rotinas,must,yes,no,Web e iPhone; na web a biblioteca fica fixa ao lado do editor (print 2)
-Editar rotina,rotinas,must,yes,no,Web e iPhone; mesmo editor da criação (print 10)
-Detalhe da rotina somente leitura,rotinas,must,yes,no,Print 9: séries; repetições e nota por exercício; sem o descanso
-Resumo da rotina (exercícios e total de séries),rotinas,should,yes,no,Atualizado no editor e no detalhe (prints 2; 9 e 10)
-Duração estimada da rotina,rotinas,could,yes,no,Print 9; fórmula do original desconhecida
-Mapa muscular e séries por músculo da rotina,rotinas,could,yes,no,Print 9; exige ilustração própria ou licenciada
-Duplicar rotina,rotinas,should,yes,no,Conteúdo do menu Mais não verificado
-Excluir rotina,rotinas,must,yes,no,Histórico permanece
-Plano de treino que agrupa rotinas,rotinas,must,yes,no,Pasta no Hevy (prints 1 e 4); ex.: ABCDE com cinco rotinas; criar; recolher; contador; rotinas avulsas
-Reordenar rotinas e mover entre planos,rotinas,should,yes,no,Arrastar e soltar
-Reordenar / substituir / remover exercício,rotinas,must,yes,no,Alça de arrastar e menu no bloco (print 10); itens do menu não vistos
-Séries planejadas com carga e repetições,rotinas,must,yes,no,Carga pode ficar vazia (print 10)
-Faixa de repetições,rotinas,should,yes,no,Ex.: 8 a 12; provável função do seletor em REPS (prints 2 e 10)
-"Tipos de série (aquecimento; drop; strip; rest-pause; falha)",rotinas,could,yes,skip,Decisão sua: séries comuns são o padrão e aquecimento não é registrado
-Superset e giant set,rotinas,must,yes,no,Só quando configurado na rotina; grupo de 2 ou mais exercícios vizinhos
-Descanso por exercício,rotinas,could,yes,skip,Decisão sua: rever só se houver app nativo
-Notas por exercício,rotinas,must,yes,no,Nota fixada à rotina confirmada (print 10); nota do treino vale só para aquele treino
-Nota fixada no exercício,rotinas,could,yes,no,Diferente da nota fixada à rotina
-Iniciar treino a partir da rotina,execução,must,yes,no,SPA no iPhone
-Iniciar treino vazio,execução,must,yes,no,SPA no iPhone
-Marcar série como concluída,execução,must,yes,no,Alvo: 1 toque quando os valores se repetem
-Valores anteriores ao lado da série,execução,must,yes,no,Configurável: qualquer treino ou mesma rotina
-Cronômetro de descanso automático,execução,could,yes,skip,Decisão sua: rever só se houver app nativo
-Duração total do treino ao salvar,execução,must,yes,no,Contada do início ao fim; aparece e pode ser corrigida só na tela de salvar
-Alerta de descanso com app em segundo plano,execução,could,yes,skip,Decisão sua: rever só se houver app nativo
-Execução totalmente offline,execução,must,yes,no,App Store do Hevy anuncia uso offline com sync
-Recuperar treino após fechar o app,execução,must,yes,no,Existência no original não verificada; persistir a cada alteração
-Alterar exercícios durante o treino,execução,must,yes,no,
-Finalizar e salvar treino,execução,must,yes,no,
-Descartar treino,execução,must,yes,no,Com confirmação
-Atualizar rotina ou manter original ao finalizar,execução,must,yes,no,
-RPE por série,execução,should,yes,no,Oculto por padrão; só no treino e não na rotina
-Manter tela ligada,execução,could,yes,no,Sem cronômetro deixa de ser necessário
-Calculadora de anilhas,execução,could,yes,no,
-Calculadora de aquecimento,execução,could,yes,skip,Decisão sua: aquecimento não é registrado
-Live Activity e Dynamic Island,execução,could,yes,no,Exige app nativo; fora do SPA
-Apple Watch,execução,could,yes,no,Exige app nativo; fora do SPA
-Tema Nord escuro,configurações,must,no,no,Base Polar Night; contraste medido no recon
-Tema Nord claro,configurações,must,no,no,Base Snow Storm; acentos Nord precisam de tons mais escuros
-Tema conforme o sistema,configurações,should,yes,no,Item Tema existe (print 8); opções não vistas
-Unidade de peso kg / lb,configurações,must,yes,no,Print 8
-Unidade de peso por exercício,configurações,should,yes,no,Útil em máquinas importadas marcadas em lb
-Unidade de distância km / mi,configurações,must,yes,no,Print 8
-Unidade de medida corporal cm / pol,configurações,could,yes,no,Print 8; só faz sentido com Medidas corporais
-Idioma pt-BR / en-US,configurações,must,yes,no,Item Idioma no print 8
-Descanso padrão,configurações,could,yes,skip,Decisão sua: rever só se houver app nativo
-SPA instalável na tela de início,plataforma,must,no,no,Um só cliente para computador e iPhone
-Sincronização entre computador e iPhone,plataforma,must,yes,no,
-Exportação de dados CSV / JSON,plataforma,should,yes,no,Exportar dados existe no original (print 8); formato não visto
-Importação de histórico via CSV,plataforma,should,yes,no,Traz seus 209 treinos pela exportação oficial do Hevy; mapear nomes para o catálogo
-Lista e detalhe de treinos,histórico,should,yes,no,Etapa 2; dados já gravados na etapa 1
-Histórico por exercício,histórico,should,yes,no,Etapa 2; aba Histórico no print 5 (rotina; data; kg x reps)
-Editar treino passado,histórico,should,yes,no,Etapa 2
-Calendário de treinos,histórico,should,yes,no,Etapa 2; print 7: mês com dias treinados marcados e semana iniciando na segunda
-Dashboard de volume; duração e repetições,dashboards,should,yes,no,Etapa 2; print 7 mostra Duração e Repetições com seletor de período; volume não visto
-Estatísticas por exercício,dashboards,should,yes,no,Etapa 2; aba Estatísticas no print 5; conteúdo não visto
-Séries por grupo muscular,dashboards,should,yes,no,Etapa 2; Pro no original
-1RM estimado e recordes pessoais,dashboards,should,yes,no,Etapa 2
-Medidas corporais,dashboards,could,yes,no,Etapa 2; peso corporal afeta volume em exercícios de peso próprio
-Apple Health,integrações,could,yes,no,Exige app nativo; fora do SPA
-API pública e plugins de IA,integrações,could,yes,no,Desenvolvedor e Apps e plugins de IA no print 8; conteúdo não visto
-Feed / seguidores / comentários / curtidas,social,could,yes,skip,Fora do escopo por decisão sua
-Perfil público e link de compartilhamento,social,could,yes,skip,Fora do escopo por decisão sua; inclui Copiar link da rotina (print 9)
-Assinatura e plano pago,conta,could,yes,skip,Uso próprio: sem cobrança
-Hevy Trainer e biblioteca de programas,conteúdo,could,yes,skip,Algoritmo e conteúdo próprios do Hevy
-Vídeos; imagens e textos do Hevy,conteúdo,could,yes,skip,Conteúdo protegido; usar mídia licenciada ou própria
-Android e Wear OS,plataforma,could,yes,skip,O SPA abre no navegador do Android; só não será testado
+feature,area,priority,status,notes
+Login por e-mail,conta,must,todo,Usuário único criado por comando no servidor; sem cadastro público
+Sign in with Apple,conta,could,skip,Uso próprio: login por e-mail basta
+Exclusão de conta pelo app,conta,could,skip,Uso próprio: sem publicação na App Store; apagar direto no banco
+Login com Google,conta,could,skip,Uso próprio: login por e-mail basta
+Catálogo inicial de exercícios de academia,exercícios,must,todo,235 em catalog.csv
+Nomes de exercícios em pt-BR e en-US,exercícios,must,todo,Trocar idioma não pode alterar histórico
+Aliases de busca por idioma,exercícios,should,todo,Ex.: voador / pec deck / crucifixo na máquina
+Vídeo de execução por link editável,exercícios,must,todo,Links ficam no banco e fora do repositório público
+Animação de execução por exercício,exercícios,could,todo,Depois; os links de vídeo cobrem a necessidade; exige mídia licenciada ou própria
+Imagem de fallback sem animação,exercícios,could,todo,Só faz sentido com animações
+Instruções de execução em texto,exercícios,should,todo,Escrever texto próprio ou usar base CC0
+Busca por nome,exercícios,must,todo,Busca parcial com botão limpar; ignorar acentos
+Filtro por grupo muscular e equipamento,exercícios,must,todo,Dois seletores acima da busca
+Criar exercício próprio,exercícios,must,todo,Mesma janela no editor; no catálogo e durante o treino
+Imagem no exercício próprio,exercícios,should,todo,Depois da segunda entrega
+Duplicar exercício do catálogo como próprio,exercícios,should,todo,
+Editar e arquivar exercício próprio,exercícios,must,todo,Arquivar em vez de excluir para preservar histórico
+Tipos de medição por exercício,exercícios,must,todo,8 tipos; define as colunas da tabela de séries
+Suporte a aeróbicos (tempo e distância),exercícios,must,todo,Esteira; bicicleta; elíptico; remo
+Inclinação / nível / velocidade em aeróbicos,exercícios,could,todo,Definir quais campos cada aparelho usa
+Criar rotina,rotinas,must,todo,Computador e celular; no computador a biblioteca fica fixa ao lado do editor
+Editar rotina,rotinas,must,todo,Computador e celular; mesmo editor da criação
+Detalhe da rotina somente leitura,rotinas,must,todo,Séries; repetições e nota por exercício
+Resumo da rotina (exercícios e total de séries),rotinas,should,todo,Atualizado no editor e no detalhe
+Duração estimada da rotina,rotinas,could,todo,Fórmula a definir
+Mapa muscular e séries por músculo da rotina,rotinas,could,todo,Exige ilustração própria ou licenciada
+Salvar rotina como nova,rotinas,must,todo,Só no editor; no treino há apenas Só hoje e Atualizar rotina
+Excluir ou arquivar rotina,rotinas,must,todo,Rotina com treino é arquivada; histórico permanece
+Plano de treino que agrupa rotinas,rotinas,must,todo,Ex.: ABCDE com cinco rotinas; criar; recolher; contador; rotinas avulsas
+Ativar e desativar plano,rotinas,must,todo,Um ativo por vez; guarda o período; nomes podem se repetir
+Copiar plano,rotinas,must,todo,Cria rascunho e mantém os valores anteriores
+Reordenar rotinas e mover entre planos,rotinas,should,todo,Arrastar e soltar
+Reordenar / substituir / remover exercício,rotinas,must,todo,Alça de arrastar e menu no bloco
+Séries planejadas com carga e repetições,rotinas,must,todo,Carga pode ficar vazia
+Faixa de repetições,rotinas,should,todo,Ex.: 8 a 12
+Tipos de série (aquecimento; drop; strip; rest-pause; falha),rotinas,could,skip,Séries comuns são o padrão e aquecimento não é registrado
+Superset e giant set,rotinas,must,todo,Só quando configurado na rotina; grupo de 2 ou mais exercícios vizinhos
+Descanso por exercício,rotinas,could,skip,Rever só se houver app nativo
+Notas por exercício,rotinas,must,todo,Nota fica na rotina; nota do treino vale só para aquele treino
+Nota fixada no exercício,rotinas,could,todo,Diferente da nota fixada à rotina
+Iniciar treino a partir da rotina,execução,must,todo,SPA no iPhone
+Iniciar treino vazio,execução,must,todo,SPA no iPhone
+Marcar série como concluída,execução,must,todo,Alvo: 1 toque quando os valores se repetem
+Valores anteriores ao lado da série,execução,must,todo,Mesma rotina e suas cópias; senão o último treino com o exercício
+Cronômetro de descanso automático,execução,could,skip,Rever só se houver app nativo
+Duração total do treino ao salvar,execução,must,todo,Contada do início ao fim; aparece e pode ser corrigida só na tela de salvar
+Alerta de descanso com app em segundo plano,execução,could,skip,Rever só se houver app nativo
+Treinar durante queda de rede,execução,must,todo,Abre com a última cópia; criar e editar planos exige rede
+Recuperar treino após fechar o app,execução,must,todo,Persistir a cada alteração
+Alterar exercícios durante o treino,execução,must,todo,
+Finalizar e salvar treino,execução,must,todo,Avisa das séries não marcadas e salva só as feitas
+Descartar treino,execução,must,todo,Com confirmação
+Só hoje ou Atualizar rotina ao finalizar,execução,must,todo,Pergunta só se mudou exercício; ordem; superset ou quantidade de séries
+RPE por série,execução,should,todo,Oculto por padrão; só no treino e não na rotina
+Manter tela ligada,execução,could,todo,Sem cronômetro deixa de ser necessário
+Calculadora de anilhas,execução,could,todo,
+Calculadora de aquecimento,execução,could,skip,Aquecimento não é registrado
+Live Activity e Dynamic Island,execução,could,todo,Exige app nativo; fora do SPA
+Apple Watch,execução,could,todo,Exige app nativo; fora do SPA
+Tema Nord escuro,configurações,must,todo,Valores em design/tokens.json
+Tema claro off-white,configurações,must,todo,Acentos derivados do Nord
+Tema conforme o sistema,configurações,must,todo,Padrão na primeira entrega
+Unidade de peso kg / lb,configurações,must,todo,Segunda entrega; a primeira usa kg
+Unidade de peso por exercício,configurações,should,todo,Útil em máquinas importadas marcadas em lb
+Unidade de distância km / mi,configurações,must,todo,Segunda entrega; a primeira usa km
+Unidade de medida corporal cm / pol,configurações,could,todo,Só faz sentido com Medidas corporais
+Idioma pt-BR / en-US,configurações,must,todo,Segunda entrega; a primeira usa pt-BR
+Descanso padrão,configurações,could,skip,Rever só se houver app nativo
+SPA instalável na tela de início,plataforma,must,todo,Um só cliente para computador e iPhone
+Sincronização entre computador e iPhone,plataforma,must,todo,
+Exportação de dados CSV / JSON,plataforma,should,todo,Segunda entrega; cópia de segurança além dos 7 dias do banco
+Importação de histórico via CSV,plataforma,should,skip,Fora do escopo
+Lista e detalhe de treinos,histórico,should,todo,Segunda entrega; no computador e no celular; dados já gravados desde a primeira entrega
+Histórico por exercício,histórico,should,todo,Segunda entrega; rotina; data; kg x reps
+Editar treino passado,histórico,should,todo,Segunda entrega
+Calendário de treinos,histórico,should,todo,Depois; mês com dias treinados marcados e semana iniciando na segunda
+Dashboard de volume; duração e repetições,dashboards,should,todo,Depois; com seletor de período
+Estatísticas por exercício,dashboards,should,todo,Depois
+Séries por grupo muscular,dashboards,should,todo,Depois; definir como contar músculo secundário
+1RM estimado e recordes pessoais,dashboards,should,todo,Depois
+Medidas corporais,dashboards,could,todo,Depois; peso corporal afeta volume em exercícios de peso próprio
+Apple Health,integrações,could,todo,Exige app nativo; fora do SPA
+API pública e plugins de IA,integrações,could,todo,Sem necessidade definida
+Feed / seguidores / comentários / curtidas,social,could,skip,Fora do escopo
+Perfil público e link de compartilhamento,social,could,skip,Fora do escopo
+Assinatura e plano pago,conta,could,skip,Uso próprio: sem cobrança
+Android e Wear OS,plataforma,could,skip,O SPA abre no navegador do Android; só não será testado

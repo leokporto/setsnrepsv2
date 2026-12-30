@@ -1,0 +1,236 @@
+name_pt,name_en,measurement_type,equipment,primary_muscle,secondary_muscles
+Supino Reto (Barra),Bench Press (Barbell),weight_reps,barbell,chest,triceps;shoulders
+Supino Reto (Halter),Bench Press (Dumbbell),weight_reps,dumbbell,chest,triceps;shoulders
+Supino Inclinado (Barra),Incline Bench Press (Barbell),weight_reps,barbell,chest,triceps;shoulders
+Supino Inclinado (Halter),Incline Bench Press (Dumbbell),weight_reps,dumbbell,chest,triceps;shoulders
+Supino Declinado (Barra),Decline Bench Press (Barbell),weight_reps,barbell,chest,triceps;shoulders
+Supino Reto (Smith),Bench Press (Smith Machine),weight_reps,smith_machine,chest,triceps;shoulders
+Supino Inclinado (Smith),Incline Bench Press (Smith Machine),weight_reps,smith_machine,chest,triceps;shoulders
+Supino (Máquina),Chest Press (Machine),weight_reps,machine,chest,triceps;shoulders
+Crucifixo Reto (Halter),Chest Fly (Dumbbell),weight_reps,dumbbell,chest,shoulders
+Crucifixo Inclinado (Halter),Incline Chest Fly (Dumbbell),weight_reps,dumbbell,chest,shoulders
+Crucifixo (Máquina),Chest Fly (Machine),weight_reps,machine,chest,shoulders
+Crossover (Cabo),Cable Crossover,weight_reps,cable,chest,shoulders
+Crossover Polia Baixa (Cabo),Low Cable Crossover,weight_reps,cable,chest,shoulders
+Pullover (Halter),Pullover (Dumbbell),weight_reps,dumbbell,chest,lats;triceps
+Flexão de Braço,Push-Up,bodyweight_reps,none,chest,triceps;shoulders
+Paralelas (Peito),Chest Dip,bodyweight_reps,none,chest,triceps;shoulders
+Puxada Alta (Cabo),Lat Pulldown (Cable),weight_reps,cable,lats,biceps;upper_back
+Puxada Triângulo (Cabo),Close-Grip Lat Pulldown (Cable),weight_reps,cable,lats,biceps;upper_back
+Puxada Supinada (Cabo),Reverse-Grip Lat Pulldown (Cable),weight_reps,cable,lats,biceps
+Puxada com Braços Estendidos (Cabo),Straight-Arm Pulldown (Cable),weight_reps,cable,lats,triceps
+Barra Fixa Pronada,Pull-Up,bodyweight_reps,none,lats,biceps;upper_back
+Barra Fixa Supinada,Chin-Up,bodyweight_reps,none,lats,biceps
+Barra Fixa Assistida (Máquina),Assisted Pull-Up (Machine),bodyweight_assisted_reps,machine,lats,biceps;upper_back
+Remada Curvada (Barra),Bent-Over Row (Barbell),weight_reps,barbell,upper_back,lats;biceps
+Remada Unilateral (Halter),One-Arm Row (Dumbbell),weight_reps,dumbbell,upper_back,lats;biceps
+Remada Baixa (Cabo),Seated Row (Cable),weight_reps,cable,upper_back,lats;biceps
+Remada Sentada (Máquina),Seated Row (Machine),weight_reps,machine,upper_back,lats;biceps
+Remada Cavalinho (Barra),T-Bar Row,weight_reps,barbell,upper_back,lats;biceps
+Remada Invertida (Suspensão),Inverted Row (Suspension),bodyweight_reps,suspension,upper_back,biceps;lats
+Levantamento Terra (Barra),Deadlift (Barbell),weight_reps,barbell,lower_back,glutes;hamstrings;traps
+Extensão Lombar (Banco Romano),Back Extension,bodyweight_reps,other,lower_back,glutes;hamstrings
+Bom Dia (Barra),Good Morning (Barbell),weight_reps,barbell,lower_back,hamstrings;glutes
+Desenvolvimento em Pé (Barra),Overhead Press (Barbell),weight_reps,barbell,shoulders,triceps
+Desenvolvimento Sentado (Halter),Seated Shoulder Press (Dumbbell),weight_reps,dumbbell,shoulders,triceps
+Desenvolvimento Sentado (Máquina),Seated Shoulder Press (Machine),weight_reps,machine,shoulders,triceps
+Desenvolvimento Arnold (Halter),Arnold Press (Dumbbell),weight_reps,dumbbell,shoulders,triceps
+Desenvolvimento (Smith),Shoulder Press (Smith Machine),weight_reps,smith_machine,shoulders,triceps
+Elevação Lateral (Halter),Lateral Raise (Dumbbell),weight_reps,dumbbell,shoulders,traps
+Elevação Lateral (Cabo),Lateral Raise (Cable),weight_reps,cable,shoulders,traps
+Elevação Lateral (Máquina),Lateral Raise (Machine),weight_reps,machine,shoulders,traps
+Elevação Frontal (Halter),Front Raise (Dumbbell),weight_reps,dumbbell,shoulders,
+Elevação Frontal (Anilha),Front Raise (Plate),weight_reps,plate,shoulders,
+Crucifixo Invertido (Máquina),Reverse Fly (Machine),weight_reps,machine,shoulders,upper_back
+Crucifixo Invertido (Halter),Reverse Fly (Dumbbell),weight_reps,dumbbell,shoulders,upper_back
+Face Pull (Cabo),Face Pull (Cable),weight_reps,cable,shoulders,upper_back;traps
+Remada Alta (Barra),Upright Row (Barbell),weight_reps,barbell,shoulders,traps
+Encolhimento (Halter),Shrug (Dumbbell),weight_reps,dumbbell,traps,forearms
+Encolhimento (Barra),Shrug (Barbell),weight_reps,barbell,traps,forearms
+Encolhimento (Smith),Shrug (Smith Machine),weight_reps,smith_machine,traps,forearms
+Rosca Direta (Barra),Biceps Curl (Barbell),weight_reps,barbell,biceps,forearms
+Rosca Direta (Barra W),Biceps Curl (EZ Bar),weight_reps,barbell,biceps,forearms
+Rosca Direta (Cabo),Biceps Curl (Cable),weight_reps,cable,biceps,forearms
+Rosca Alternada (Halter),Alternating Biceps Curl (Dumbbell),weight_reps,dumbbell,biceps,forearms
+Rosca Martelo (Halter),Hammer Curl (Dumbbell),weight_reps,dumbbell,biceps,forearms
+Rosca Martelo com Corda (Cabo),Rope Hammer Curl (Cable),weight_reps,cable,biceps,forearms
+Rosca Inclinada (Halter),Incline Biceps Curl (Dumbbell),weight_reps,dumbbell,biceps,forearms
+Rosca Concentrada (Halter),Concentration Curl (Dumbbell),weight_reps,dumbbell,biceps,
+Rosca Scott (Barra W),Preacher Curl (EZ Bar),weight_reps,barbell,biceps,forearms
+Rosca Scott (Máquina),Preacher Curl (Machine),weight_reps,machine,biceps,forearms
+Tríceps na Polia (Barra),Triceps Pushdown (Bar),weight_reps,cable,triceps,
+Tríceps na Polia (Corda),Triceps Pushdown (Rope),weight_reps,cable,triceps,
+Tríceps Francês (Cabo),Overhead Triceps Extension (Cable),weight_reps,cable,triceps,
+Tríceps Francês (Halter),Overhead Triceps Extension (Dumbbell),weight_reps,dumbbell,triceps,
+Tríceps Testa (Barra),Skullcrusher (Barbell),weight_reps,barbell,triceps,
+Tríceps Testa (Cabo),Skullcrusher (Cable),weight_reps,cable,triceps,
+Tríceps Coice (Halter),Triceps Kickback (Dumbbell),weight_reps,dumbbell,triceps,
+Supino Fechado (Barra),Close-Grip Bench Press (Barbell),weight_reps,barbell,triceps,chest;shoulders
+Mergulho no Banco,Bench Dip,bodyweight_reps,none,triceps,chest;shoulders
+Paralelas (Tríceps),Triceps Dip,bodyweight_reps,none,triceps,chest;shoulders
+Rosca de Punho (Barra),Wrist Curl (Barbell),weight_reps,barbell,forearms,
+Rosca de Punho Invertida (Barra),Reverse Wrist Curl (Barbell),weight_reps,barbell,forearms,
+Rosca Inversa (Barra),Reverse Curl (Barbell),weight_reps,barbell,forearms,biceps
+Agachamento Livre (Barra),Squat (Barbell),weight_reps,barbell,quadriceps,glutes;hamstrings
+Agachamento Frontal (Barra),Front Squat (Barbell),weight_reps,barbell,quadriceps,glutes
+Agachamento (Smith),Squat (Smith Machine),weight_reps,smith_machine,quadriceps,glutes;hamstrings
+Agachamento Hack (Máquina),Hack Squat (Machine),weight_reps,machine,quadriceps,glutes
+Agachamento Búlgaro (Halter),Bulgarian Split Squat (Dumbbell),weight_reps,dumbbell,quadriceps,glutes;hamstrings
+Agachamento Goblet (Kettlebell),Goblet Squat (Kettlebell),weight_reps,kettlebell,quadriceps,glutes
+Leg Press 45º (Máquina),45-Degree Leg Press (Machine),weight_reps,machine,quadriceps,glutes;hamstrings
+Leg Press Horizontal (Máquina),Horizontal Leg Press (Machine),weight_reps,machine,quadriceps,glutes;hamstrings
+Cadeira Extensora (Máquina),Leg Extension (Machine),weight_reps,machine,quadriceps,
+Afundo (Halter),Lunge (Dumbbell),weight_reps,dumbbell,quadriceps,glutes;hamstrings
+Passada (Halter),Walking Lunge (Dumbbell),weight_reps,dumbbell,quadriceps,glutes;hamstrings
+Subida no Banco (Halter),Step-Up (Dumbbell),weight_reps,dumbbell,quadriceps,glutes
+Mesa Flexora (Máquina),Lying Leg Curl (Machine),weight_reps,machine,hamstrings,calves
+Cadeira Flexora (Máquina),Seated Leg Curl (Machine),weight_reps,machine,hamstrings,calves
+Stiff (Barra),Stiff-Leg Deadlift (Barbell),weight_reps,barbell,hamstrings,glutes;lower_back
+Stiff (Halter),Stiff-Leg Deadlift (Dumbbell),weight_reps,dumbbell,hamstrings,glutes;lower_back
+Levantamento Terra Romeno (Barra),Romanian Deadlift (Barbell),weight_reps,barbell,hamstrings,glutes;lower_back
+Levantamento Terra Sumô (Barra),Sumo Deadlift (Barbell),weight_reps,barbell,glutes,hamstrings;adductors;quadriceps
+Elevação Pélvica (Barra),Hip Thrust (Barbell),weight_reps,barbell,glutes,hamstrings
+Elevação Pélvica (Máquina),Hip Thrust (Machine),weight_reps,machine,glutes,hamstrings
+Glúteo na Polia (Cabo),Glute Kickback (Cable),weight_reps,cable,glutes,hamstrings
+Cadeira Abdutora (Máquina),Hip Abduction (Machine),weight_reps,machine,abductors,glutes
+Cadeira Adutora (Máquina),Hip Adduction (Machine),weight_reps,machine,adductors,
+Panturrilha em Pé (Máquina),Standing Calf Raise (Machine),weight_reps,machine,calves,
+Panturrilha Sentado (Máquina),Seated Calf Raise (Machine),weight_reps,machine,calves,
+Panturrilha no Leg Press (Máquina),Calf Press on Leg Press (Machine),weight_reps,machine,calves,
+Abdominal Supra,Crunch,bodyweight_reps,none,abdominals,
+Abdominal Completo,Sit-Up,bodyweight_reps,none,abdominals,
+Abdominal (Máquina),Crunch (Machine),weight_reps,machine,abdominals,
+Abdominal na Polia (Cabo),Kneeling Crunch (Cable),weight_reps,cable,abdominals,
+Abdominal Declinado,Decline Crunch,bodyweight_reps,other,abdominals,
+Abdominal Bicicleta,Bicycle Crunch,reps_only,none,abdominals,
+Abdominal Tesoura,Scissor Kicks,reps_only,none,abdominals,
+Elevação de Pernas Deitado,Lying Leg Raise,bodyweight_reps,none,abdominals,
+Elevação de Pernas na Barra,Hanging Leg Raise,bodyweight_reps,none,abdominals,forearms
+Rotação Russa (Anilha),Russian Twist (Plate),weight_reps,plate,abdominals,
+Roda Abdominal,Ab Wheel Rollout,reps_only,other,abdominals,shoulders;lower_back
+Prancha,Plank,duration,none,abdominals,lower_back
+Prancha Lateral,Side Plank,duration,none,abdominals,
+Swing (Kettlebell),Swing (Kettlebell),weight_reps,kettlebell,glutes,hamstrings;lower_back
+Levantamento Turco (Kettlebell),Turkish Get-Up (Kettlebell),weight_reps,kettlebell,full_body,
+Arremesso Unilateral (Kettlebell),Clean and Press (Kettlebell),weight_reps,kettlebell,full_body,
+Flexão de Braço (Suspensão),Push-Up (Suspension),bodyweight_reps,suspension,chest,triceps;shoulders
+Rosca Bíceps (Suspensão),Biceps Curl (Suspension),bodyweight_reps,suspension,biceps,forearms
+Tríceps (Suspensão),Triceps Extension (Suspension),bodyweight_reps,suspension,triceps,
+Agachamento (Suspensão),Squat (Suspension),bodyweight_reps,suspension,quadriceps,glutes
+Caminhada do Fazendeiro (Halter),Farmer's Walk (Dumbbell),short_distance_weight,dumbbell,forearms,traps;full_body
+Esteira,Treadmill,distance_duration,cardio_machine,cardio,
+Bicicleta Ergométrica,Stationary Bike,distance_duration,cardio_machine,cardio,
+Elíptico,Elliptical,distance_duration,cardio_machine,cardio,
+Remo Ergométrico,Rowing Machine,distance_duration,cardio_machine,cardio,upper_back
+Escada,Stair Climber,duration,cardio_machine,cardio,quadriceps;glutes
+Supino Declinado (Halter),Decline Bench Press (Dumbbell),weight_reps,dumbbell,chest,triceps;shoulders
+Supino Declinado (Smith),Decline Bench Press (Smith Machine),weight_reps,smith_machine,chest,triceps;shoulders
+Crucifixo Reto (Cabo),Chest Fly (Cable),weight_reps,cable,chest,shoulders
+Crucifixo Inclinado (Cabo),Incline Chest Fly (Cable),weight_reps,cable,chest,shoulders
+Crucifixo Declinado (Halter),Decline Chest Fly (Dumbbell),weight_reps,dumbbell,chest,shoulders
+Crucifixo Declinado (Cabo),Decline Chest Fly (Cable),weight_reps,cable,chest,shoulders
+Crossover Polia Média (Cabo),Mid Cable Crossover,weight_reps,cable,chest,shoulders
+Barra Fixa com Triângulo,Neutral-Grip Pull-Up,bodyweight_reps,none,lats,biceps;upper_back
+Remada Curvada Supinada (Barra),Reverse-Grip Bent-Over Row (Barbell),weight_reps,barbell,upper_back,lats;biceps
+Remada Curvada Pronada (Halter),Overhand Bent-Over Row (Dumbbell),weight_reps,dumbbell,upper_back,lats;biceps
+Remada Curvada Supinada (Halter),Underhand Bent-Over Row (Dumbbell),weight_reps,dumbbell,upper_back,lats;biceps
+Remada Curvada Neutra (Halter),Neutral-Grip Bent-Over Row (Dumbbell),weight_reps,dumbbell,upper_back,lats;biceps
+Remada Pronada (Máquina),Overhand Row (Machine),weight_reps,machine,upper_back,lats;biceps
+Remada Supinada (Máquina),Underhand Row (Machine),weight_reps,machine,upper_back,lats;biceps
+Remada Pronada (Cabo),Overhand Row (Cable),weight_reps,cable,upper_back,lats;biceps
+Remada Supinada (Cabo),Underhand Row (Cable),weight_reps,cable,upper_back,lats;biceps
+Remada Unilateral Pronada (Cabo),One-Arm Overhand Row (Cable),weight_reps,cable,upper_back,lats;biceps
+Remada Unilateral Supinada (Cabo),One-Arm Underhand Row (Cable),weight_reps,cable,upper_back,lats;biceps
+Remada Unilateral Neutra (Cabo),One-Arm Neutral-Grip Row (Cable),weight_reps,cable,upper_back,lats;biceps
+Remada Unilateral Pronada (Halter),One-Arm Overhand Row (Dumbbell),weight_reps,dumbbell,upper_back,lats;biceps
+Remada Unilateral Supinada (Halter),One-Arm Underhand Row (Dumbbell),weight_reps,dumbbell,upper_back,lats;biceps
+Puxada com Braços Estendidos Supinada (Cabo),Underhand Straight-Arm Pulldown (Cable),weight_reps,cable,lats,triceps
+Puxada com Braços Estendidos com Corda (Cabo),Rope Straight-Arm Pulldown (Cable),weight_reps,cable,lats,triceps
+Elevação Lateral Sentado (Halter),Seated Lateral Raise (Dumbbell),weight_reps,dumbbell,shoulders,traps
+Elevação Lateral Unilateral no Banco Inclinado (Halter),One-Arm Incline Lateral Raise (Dumbbell),weight_reps,dumbbell,shoulders,traps
+Elevação Lateral Anterior (Cabo),Lateral Raise in Front of Body (Cable),weight_reps,cable,shoulders,traps
+Elevação Lateral Posterior (Cabo),Lateral Raise Behind Body (Cable),weight_reps,cable,shoulders,traps
+Elevação Frontal Pronada (Barra),Overhand Front Raise (Barbell),weight_reps,barbell,shoulders,
+Elevação Frontal Supinada (Barra),Underhand Front Raise (Barbell),weight_reps,barbell,shoulders,
+Elevação Frontal Supinada (Halter),Underhand Front Raise (Dumbbell),weight_reps,dumbbell,shoulders,
+Elevação Frontal Neutra (Halter),Neutral-Grip Front Raise (Dumbbell),weight_reps,dumbbell,shoulders,
+Elevação Frontal Cruzada (Halter),Cross-Body Front Raise (Dumbbell),weight_reps,dumbbell,shoulders,
+Elevação Frontal Pronada (Cabo),Overhand Front Raise (Cable),weight_reps,cable,shoulders,
+Elevação Frontal Supinada (Cabo),Underhand Front Raise (Cable),weight_reps,cable,shoulders,
+Elevação Frontal com Corda (Cabo),Rope Front Raise (Cable),weight_reps,cable,shoulders,
+Crucifixo Invertido (Cabo),Reverse Fly (Cable),weight_reps,cable,shoulders,upper_back
+Desenvolvimento Anterior (Barra),Front Shoulder Press (Barbell),weight_reps,barbell,shoulders,triceps
+Rotação Externa de Ombro (Barra),Shoulder External Rotation (Barbell),weight_reps,barbell,shoulders,
+Rotação Externa de Ombro (Halter),Shoulder External Rotation (Dumbbell),weight_reps,dumbbell,shoulders,
+Rotação Externa de Ombro (Cabo),Shoulder External Rotation (Cable),weight_reps,cable,shoulders,
+Rotação Interna de Ombro (Barra),Shoulder Internal Rotation (Barbell),weight_reps,barbell,shoulders,
+Rotação Interna de Ombro (Halter),Shoulder Internal Rotation (Dumbbell),weight_reps,dumbbell,shoulders,
+Rotação Interna de Ombro (Cabo),Shoulder Internal Rotation (Cable),weight_reps,cable,shoulders,
+Encolhimento Posterior (Barra),Behind-the-Back Shrug (Barbell),weight_reps,barbell,traps,forearms
+Encolhimento Posterior (Smith),Behind-the-Back Shrug (Smith Machine),weight_reps,smith_machine,traps,forearms
+Remada Alta (Halter),Upright Row (Dumbbell),weight_reps,dumbbell,shoulders,traps
+Remada Alta (Cabo),Upright Row (Cable),weight_reps,cable,shoulders,traps
+Remada Alta (Smith),Upright Row (Smith Machine),weight_reps,smith_machine,shoulders,traps
+Supino Fechado (Smith),Close-Grip Bench Press (Smith Machine),weight_reps,smith_machine,triceps,chest;shoulders
+Tríceps Testa Supinado (Barra),Reverse-Grip Skullcrusher (Barbell),weight_reps,barbell,triceps,
+Tríceps Testa (Anilha),Skullcrusher (Plate),weight_reps,plate,triceps,
+Tríceps Testa Pronado (Halter),Overhand Skullcrusher (Dumbbell),weight_reps,dumbbell,triceps,
+Tríceps Testa Supinado (Halter),Underhand Skullcrusher (Dumbbell),weight_reps,dumbbell,triceps,
+Tríceps Testa Neutro (Halter),Neutral-Grip Skullcrusher (Dumbbell),weight_reps,dumbbell,triceps,
+Tríceps na Polia Supinado,Reverse-Grip Triceps Pushdown,weight_reps,cable,triceps,
+Tríceps na Polia Unilateral Pronado,One-Arm Overhand Triceps Pushdown,weight_reps,cable,triceps,
+Tríceps na Polia Unilateral Supinado,One-Arm Underhand Triceps Pushdown,weight_reps,cable,triceps,
+Tríceps Francês (Anilha),Overhead Triceps Extension (Plate),weight_reps,plate,triceps,
+Tríceps Francês Supinado (Barra),Underhand Overhead Triceps Extension (Barbell),weight_reps,barbell,triceps,
+Tríceps Francês Supinado (Halter),Underhand Overhead Triceps Extension (Dumbbell),weight_reps,dumbbell,triceps,
+Tríceps Coice Unilateral (Halter),One-Arm Triceps Kickback (Dumbbell),weight_reps,dumbbell,triceps,
+Tríceps Coice Unilateral (Cabo),One-Arm Triceps Kickback (Cable),weight_reps,cable,triceps,
+Flexão de Braço Fechada,Close-Grip Push-Up,bodyweight_reps,none,triceps,chest;shoulders
+Rosca Direta (Halter),Biceps Curl (Dumbbell),weight_reps,dumbbell,biceps,forearms
+Rosca Direta (Máquina),Biceps Curl (Machine),weight_reps,machine,biceps,forearms
+Rosca Martelo (Barra H),Hammer Curl (Neutral-Grip Bar),weight_reps,barbell,biceps,forearms
+Rosca Alternada (Cabo),Alternating Biceps Curl (Cable),weight_reps,cable,biceps,forearms
+Rosca Scott (Halter),Preacher Curl (Dumbbell),weight_reps,dumbbell,biceps,forearms
+Rosca Concentrada Bilateral (Halter),Two-Arm Concentration Curl (Dumbbell),weight_reps,dumbbell,biceps,
+Rosca Concentrada Martelo (Halter),Hammer Concentration Curl (Dumbbell),weight_reps,dumbbell,biceps,forearms
+Rosca de Punho em Pé (Barra),Standing Wrist Curl (Barbell),weight_reps,barbell,forearms,
+Rosca de Punho (Cabo),Wrist Curl (Cable),weight_reps,cable,forearms,
+Rosca de Punho Invertida em Pé (Barra),Standing Reverse Wrist Curl (Barbell),weight_reps,barbell,forearms,
+Rosca de Punho Invertida (Cabo),Reverse Wrist Curl (Cable),weight_reps,cable,forearms,
+Rotação de Punho,Wrist Rotation,weight_reps,other,forearms,
+Rosca Inversa (Cabo),Reverse Curl (Cable),weight_reps,cable,forearms,biceps
+Rosca Inversa Unilateral,One-Arm Reverse Curl,weight_reps,other,forearms,biceps
+Hand Grip,Hand Grip,weight_reps,other,forearms,
+Agachamento (Halter),Squat (Dumbbell),weight_reps,dumbbell,quadriceps,glutes;hamstrings
+Agachamento Frontal (Smith),Front Squat (Smith Machine),weight_reps,smith_machine,quadriceps,glutes
+Agachamento Sumô (Barra),Sumo Squat (Barbell),weight_reps,barbell,quadriceps,adductors;glutes
+Agachamento Sumô (Smith),Sumo Squat (Smith Machine),weight_reps,smith_machine,quadriceps,adductors;glutes
+Agachamento Sumô Hack (Máquina),Sumo Hack Squat (Machine),weight_reps,machine,quadriceps,adductors;glutes
+Agachamento Búlgaro (Barra),Bulgarian Split Squat (Barbell),weight_reps,barbell,quadriceps,glutes;hamstrings
+Agachamento Búlgaro (Smith),Bulgarian Split Squat (Smith Machine),weight_reps,smith_machine,quadriceps,glutes;hamstrings
+Passada (Barra),Walking Lunge (Barbell),weight_reps,barbell,quadriceps,glutes;hamstrings
+Afundo (Barra),Lunge (Barbell),weight_reps,barbell,quadriceps,glutes;hamstrings
+Afundo (Smith),Lunge (Smith Machine),weight_reps,smith_machine,quadriceps,glutes;hamstrings
+Avanço (Barra),Forward Lunge (Barbell),weight_reps,barbell,quadriceps,glutes;hamstrings
+Avanço (Halter),Forward Lunge (Dumbbell),weight_reps,dumbbell,quadriceps,glutes;hamstrings
+Avanço (Smith),Forward Lunge (Smith Machine),weight_reps,smith_machine,quadriceps,glutes;hamstrings
+Leg Press Adutores (Máquina),Wide-Stance Leg Press (Machine),weight_reps,machine,adductors,quadriceps;glutes
+Stiff (Smith),Stiff-Leg Deadlift (Smith Machine),weight_reps,smith_machine,hamstrings,glutes;lower_back
+Flexora em Pé (Máquina),Standing Leg Curl (Machine),weight_reps,machine,hamstrings,calves
+Glúteo 4 Apoios Joelho Estendido,Straight-Leg Donkey Kick,bodyweight_reps,none,glutes,hamstrings
+Glúteo 4 Apoios Joelho Flexionado,Bent-Knee Donkey Kick,bodyweight_reps,none,glutes,hamstrings
+Glúteo 4 Apoios (Smith),Donkey Kick (Smith Machine),weight_reps,smith_machine,glutes,hamstrings
+Glúteo (Máquina),Glute Kickback (Machine),weight_reps,machine,glutes,hamstrings
+Glúteo na Polia Joelho Flexionado (Cabo),Bent-Knee Glute Kickback (Cable),weight_reps,cable,glutes,hamstrings
+Elevação Pélvica (Halter),Hip Thrust (Dumbbell),weight_reps,dumbbell,glutes,hamstrings
+Elevação Pélvica (Anilha),Hip Thrust (Plate),weight_reps,plate,glutes,hamstrings
+Panturrilha em Pé no Hack (Máquina),Hack Squat Calf Raise (Machine),weight_reps,machine,calves,
+Panturrilha em Pé (Smith),Standing Calf Raise (Smith Machine),weight_reps,smith_machine,calves,
+Panturrilha em Pé (Livre),Standing Calf Raise (Free),bodyweight_reps,none,calves,
+Panturrilha Sentado (Smith),Seated Calf Raise (Smith Machine),weight_reps,smith_machine,calves,
+Panturrilha Sentado (Livre),Seated Calf Raise (Free),weight_reps,other,calves,
+Abdominal Oblíquo,Oblique Crunch,bodyweight_reps,none,abdominals,
+Vácuo Abdominal,Stomach Vacuum,duration,none,abdominals,
+Extensão de Pescoço,Neck Extension,bodyweight_reps,none,neck,
+Flexão de Pescoço,Neck Flexion,bodyweight_reps,none,neck,
+Puxada com Braços Estendidos com Barra (Cabo),Bar Straight-Arm Pulldown (Cable),weight_reps,cable,lats,triceps

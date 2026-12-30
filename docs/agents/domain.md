@@ -22,12 +22,13 @@ This is a single-context repo:
 
 ## Existing project docs
 
-Written in Portuguese, before these skills were set up:
+Written in Portuguese:
 
 - `docs/architecture.md`: decisions, stack, sync, API and build order
 - `docs/schema.sql`: target database schema
-- `docs/recon.md`: screens (S-IDs), flows (F-IDs) and inferred data model
+- `docs/screens-and-flows.md`: screens (S-IDs), flows (F-IDs), animation options and scope
 - `docs/features.csv`: prioritised feature matrix
+- `docs/catalog.csv`: exercise catalogue, source of the seed
 - `docs/design/components.md` and `docs/design/tokens.json`: design system
 
 ## Use the glossary's vocabulary

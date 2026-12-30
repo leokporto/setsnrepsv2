@@ -14,11 +14,11 @@ const css = `/* Gerado por scripts/tokens.mjs. Edite docs/design/tokens.json. */
 ${scheme('light')}
 }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme='nord-light']) {
+  :root:not([data-theme='light']) {
 ${indent(scheme('dark'))}
   }
 }
-:root[data-theme='nord-dark'] {
+:root[data-theme='dark'] {
 ${scheme('dark')}
 }
 

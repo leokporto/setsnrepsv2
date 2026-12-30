@@ -5,3 +5,6 @@ bin/
 obj/
 .env
 .env.*
+
+# Links de videos de curso e referencias visuais: ficam so nesta maquina
+/private/
