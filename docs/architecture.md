@@ -33,7 +33,7 @@ Telas e fluxos: `screens-and-flows.md`. Prioridades: `features.csv`. Schema: `sc
 
 ```
 src/Api            uma API, organizada por feature (Exercises, Plans, Routines, Workouts, Sync)
-src/Api.Tests      testes contra SQL Server real
+src/Api.Tests      testes contra SQL Server em contêiner
 src/web            o SPA
 docs               este material; design system em docs/design
 private            fora do Git: links dos vídeos de execução e referências locais
@@ -51,7 +51,7 @@ private            fora do Git: links dos vídeos de execução e referências l
 - **`GET /health` não consulta o banco.** Uma checagem periódica o manteria acordado e gastaria a cota.
 - O app também desliga sem uso (zero réplicas), então nada importante pode ficar só na memória. Por isso o bloqueio de login fica no banco.
 - **Backup:** restauração a qualquer ponto dos últimos 7 dias. Isso não limita o histórico, que é permanente. A exportação em arquivo entra na segunda entrega.
-- Confirmar na criação se a região Brasil Sul aceita a camada gratuita do Azure SQL; a página não lista regiões.
+- **Região:** Brazil South. Se ela não aceitar a camada gratuita do Azure SQL, o que só se descobre na criação, tudo vai para East US. API e banco ficam sempre na mesma região, porque cada consulta atravessaria a distância.
 
 ### O que o SPA consegue no iPhone
 
@@ -86,7 +86,7 @@ rascunho  -- ativar -->  ativo  -- desativar, ou ativar outro -->  desativado
 | Ativo | sim | sim | não |
 | Desativado | não | não | não |
 
-- Só existe um plano ativo. O banco garante isso.
+- Só existe um plano ativo. O banco garante isso. Plano sem rotinas não pode ser ativado.
 - Ativar um plano desativa o anterior e grava as duas datas. A tela mostra "ABCDE, fev-mar 2027".
 - Nomes podem se repetir. A chave é o id, não o nome com a data.
 - Uma desativação pode ser desfeita enquanto nenhum outro plano for ativado.
@@ -101,13 +101,15 @@ rascunho  -- ativar -->  ativo  -- desativar, ou ativar outro -->  desativado
 - **Valor que aparece:** o do último treino da mesma linhagem de rotina, na mesma posição de série. Sem ele, o do último treino com aquele exercício. Sem nenhum, a carga da rotina.
 - Dá para adicionar, trocar, remover e reordenar exercícios, e criar um exercício próprio na hora.
 - Só um treino em andamento por aparelho. Ele não passa de um aparelho para outro.
-- No computador não há botão de iniciar treino.
+- Só aparelho de toque inicia treino, qualquer que seja a largura da tela. No computador não há esse botão.
 
 ### Ao finalizar
 
 1. Se houver séries não marcadas, o app avisa quantas são. Confirmando, salva só as feitas; exercício sem nenhuma série feita não entra.
 2. Mostra a duração total, corrigível.
-3. Se mudaram exercícios, ordem, superset ou quantidade de séries, pergunta: **Só hoje** (padrão) ou **Atualizar rotina**. Série pulada e mudança de carga ou repetições não contam.
+3. Se mudaram exercícios, ordem, superset ou quantidade de séries, pergunta: **Só hoje** (padrão) ou **Atualizar rotina**. Série pulada e mudança de carga ou repetições não contam. "Atualizar rotina" muda só a estrutura: séries e exercícios novos entram com os valores feitos, e as cargas que já estavam na rotina ficam como estavam.
+
+Treino sem nenhuma série feita não é salvo; o app oferece descartar.
 
 O treino guarda o nome do plano e da rotina daquele dia, então mudanças posteriores não alteram o passado.
 
@@ -239,7 +241,7 @@ Busca e filtros rodam no cliente, sem acento e com aliases, porque o catálogo c
 
 ## The parts that bite
 
-- **Teste no iPhone exige HTTPS:** o service worker não roda em `http://` pela rede local. O teste no aparelho é feito na versão publicada no Azure.
+- **Teste no iPhone exige HTTPS:** o service worker não roda em `http://` pela rede local. Todo o resto é testado antes em Docker; o teste no aparelho é feito na versão publicada no Azure.
 - **Atualização do app durante o treino:** a versão nova só é aplicada sem treino em andamento.
 - **Safari e app instalado são separados:** login e dados não são compartilhados entre eles. Instalar antes do primeiro treino.
 - **Fuso horário:** instantes em UTC. O dia do treino vem de `workouts.time_zone`, senão um treino às 22h cai no dia seguinte.
@@ -247,7 +249,7 @@ Busca e filtros rodam no cliente, sem acento e com aliases, porque o catálogo c
 - **Corrida no cursor:** uma gravação lenta pode confirmar depois de outra com número maior. A leitura vai só até `min_active_rowversion()`, então o aparelho não pula nenhuma.
 - **Banco restaurado de backup:** o cursor do aparelho fica à frente do banco. A API percebe e pede sync completo.
 - **Sessão vencida no meio do treino:** não bloqueia nada. O app só pede login na hora de enviar. A sessão dura 90 dias e se renova com o uso.
-- **App público na internet:** sem rota de cadastro; senha longa; bloqueio temporário após falhas seguidas. Cookie `HttpOnly`, `Secure`, `SameSite=Strict`. Senhas e conexões ficam nos segredos do Azure e do GitHub, nunca no repositório.
+- **App público na internet:** sem rota de cadastro; senha de no mínimo 15 caracteres; 5 falhas seguidas bloqueiam por 15 minutos. Cookie `HttpOnly`, `Secure`, `SameSite=Strict`. Senhas e conexões ficam nos segredos do Azure e do GitHub, nunca no repositório.
 - **Licença de mídia:** uso próprio não dispensa licença. Mídia e bases da RepDB **não entram no Git**, porque a licença veta redistribuição.
 - **Séries por músculo:** definir se músculo secundário conta inteiro, meio ou nada antes de construir o S19.
 
@@ -255,7 +257,7 @@ Busca e filtros rodam no cliente, sem acento e com aliases, porque o catálogo c
 
 As telas do celular são o mesmo SPA em largura menor: S08 é o S04, S10 é o S05, S11 é o S20 e S15 é o S06.
 
-1. **Fatia vertical.** Login, criar rotina no computador, treinar no iPhone, ver o treino no banco. Já publicada no Azure.
+1. **Fatia vertical.** Login, criar rotina no computador, treinar no iPhone, ver o treino no banco. Aceita em Docker e, em seguida, publicada no Azure.
    - Telas: S01, S02, S04, S07, S12, S14, em versão simples
    - **Pronto quando:** fechar o app no meio do treino não perde série; reenviar o treino não duplica; o app reabre no iPhone em modo avião
 2. **Resto da primeira entrega.** Copiar, ativar e desativar planos; superset; valores anteriores; trocar exercícios no treino; "Só hoje" e "Atualizar rotina"; treino livre; exercício próprio; vídeos. Português, kg e km, tema conforme o aparelho.
